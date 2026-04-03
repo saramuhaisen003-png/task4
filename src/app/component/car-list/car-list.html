@@ -1,0 +1,11 @@
+
+<h3>Car List</h3>
+
+<a routerLink="/add">Add Car</a>
+
+<ul>
+  <li *ngFor="let car of cars">
+    {{ car.name }} - {{ car.model }}
+    <button (click)="deleteCar(car.id)">Delete</button>
+  </li>
+</ul>
